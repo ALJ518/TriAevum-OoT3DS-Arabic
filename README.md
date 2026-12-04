@@ -18,12 +18,3 @@
    https://etrdream.com/game/zelda-ocarina-of-time/
 5. **التثبيت:** اسحب ملف التعريب الـ **ZIP** وأفلته مباشرةً فوق ملف **`تثبيت تعريب الحلم المتجدد.bat`** (لا يحتاج بايثون أو أي برامج إضافية).
 6. **التشغيل:** بعد انتهاء التثبيت، افتح **`Echoes_of_Time.exe`** مباشرةً وستعمل اللعبة بالتعريب.
-
----
-
-## للمطورين (البناء من السورس)
-* السكربت المصدري موجود في `build_custom_o3ro.py`.
-* للتحويل إلى `.exe` استخدم:
-  ```powershell
-  pip install pyinstaller pillow
-  pyinstaller --onefile --console --clean --name build_custom_o3ro build_custom_o3ro.py
